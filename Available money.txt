@@ -1,0 +1,12 @@
+#include <stdio.h>
+
+int main()
+{
+    int savings,wallet;
+    scanf("%d %d",&savings,&wallet);
+    
+    int Available_money = savings + wallet;
+    printf("Available money:%d",Available_money);
+
+    return 0;
+}
