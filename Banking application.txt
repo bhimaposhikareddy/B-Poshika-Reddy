@@ -1,0 +1,25 @@
+#include <stdio.h>
+     int minamount = 1000;
+     void entry(){
+         printf("....Welcome to SBI Bank....");
+     }
+     void deposit(int amount){
+         minamount = minamount+amount;
+         printf("Deposited Successfully\n");
+     }
+     void withdraw(int amount){
+         minamount = minamount-amount;
+         printf("Withdrawl Successfully\n");
+     }
+     int returnbalance(){
+         return minamount;
+     }
+     void close(){
+         printf("....Thanks for Choosing SBI Bank!!....Visit Again");
+     }
+int main()
+{
+    entry();
+    
+    return 0;
+}
